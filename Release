@@ -1,0 +1,28 @@
+Origin: Flappy Bird Local Repo
+Label: Flappy Bird
+Suite: stable
+Codename: ios
+Components: main
+Architectures: iphoneos-arm iphoneos-arm64
+Date: Wed, 16 Dec 2026 20:12:08 +0000
+Description: Flappy Bird packages for Sileo
+MD5Sum:
+ ceece281c57f501f8482291e1f384642     1526 Packages
+ aad6b3118c488d47498fd24c0862a85e      714 Packages.gz
+ 26b4b4e92b14b7dcacfedf54902aaaaa      828 Packages.bz2
+ 873022df562458b42c500f38d325138e      752 Packages.xz
+SHA1:
+ 59345de9f79ad59aeafcb361a7ad4542df1aaa0c     1526 Packages
+ 910cb082b7a652082ed3ec2548a36b78d9d34fa6      714 Packages.gz
+ 1560b5f680f77e0652b353631647160d249af4d7      828 Packages.bz2
+ a735889bc520e4b46b2b6c9b4377b4d87504d186      752 Packages.xz
+SHA256:
+ 1f59114195e5642ba42cb588a47f103dff718c4cd59ccec1644e03fc9f54acaa     1526 Packages
+ c1b186d172eccda7f15a129de170929cb75008406ee97fcaae49b66e66ceda4d      714 Packages.gz
+ f1072e5e8cddfe055d78755abd26617d44c084319bf33ccce24b600e7500443d      828 Packages.bz2
+ 0926542437a0b02be97059b5c26a8ac5ab201e29c61245684358a7256bde8408      752 Packages.xz
+SHA512:
+ 5e053b16cde1877ced61800fef6ea30cd23591770159e48c256a91f11c6a665c9a1d531037ea47711e8c8bd2c0bef064c59dd7efbfa68b33213676a4e3edae93     1526 Packages
+ 3b0b826412d5f1ce8c3a9872dc6b47b8eb97e303270416085a13cd2abd12bdff4aca3b33544a396147867a59103c8bab3aa047c9dab9447446525a247ff47ee4      714 Packages.gz
+ 381686a5d73fedc7330a4adec785e58235cfc4d876e01f39a982ddaf8e23b149ca9c1e85da13c9f83681f32a3bce5d7b15fbccbef27b531f38ec22f9114aa3e4      828 Packages.bz2
+ a67aa8b4ef76653bf2beb620c0620537c5211f389eb0f6f8690689318e7c93278f5bec0076a41af1e0fe140921a92afa082168ec22373584bc721659e94d496b      752 Packages.xz
